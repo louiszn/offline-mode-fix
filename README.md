@@ -1,10 +1,5 @@
 # Offline Mode Fix
 
-> [!NOTE]
-> Active development and source code for this project are hosted on [Codeberg](https://codeberg.org/louiszn/offline-mode-fix).
->
-> If you are reading this on another platform, you are viewing a read-only mirror. Please open all issues, pull requests on the official Codeberg repository.
-
 A lightweight client-side Fabric mod that fixes chat lag spikes and UI issues on offline-mode Minecraft servers.
 
 ## Features
@@ -32,9 +27,3 @@ It's a client-side mod! Please don't use it on servers.
 - Java 25 or later
 - IntelliJ IDEA (recommended)
 - [Stonecutter Dev](https://plugins.jetbrains.com/plugin/25044-stonecutter-dev) and [Minecraft Development](https://plugins.jetbrains.com/plugin/8327-minecraft-development) for IntelliJ IDEA
-
-## Contributing
-
-Contributions are welcome! Feel free to open an issue or submit a pull request on [Codeberg](https://codeberg.org/louiszn/offline-mode-fix).
-
-This project supports multiple Minecraft versions using [Stonecutter](https://codeberg.org/stonecutter/stonecutter). Please make sure your changes work across the relevant versions before submitting a pull request.
